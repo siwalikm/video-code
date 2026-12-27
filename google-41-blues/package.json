@@ -1,0 +1,11 @@
+{
+  "name": "google-41-blues",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.15"
+  },
+  "devDependencies": {
+    "@netlify/edge-functions": "^5.1.1"
+  }
+}
