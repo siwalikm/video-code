@@ -1,6 +1,6 @@
 # A/B test a website in 15 lines
 
-The code from my video "Google Tested 41 Blues. One Made Them a Fortune."
+The code from my video ["Google Tested 41 Blues. One Made Them a Fortune."](https://youtu.be/cS4z950EvQI)
 
 [`ab.ts`](netlify/edge-functions/ab.ts) is a Netlify edge function (15 lines without the imports and comments).
 It picks version A or B on the server, before the page is sent, so there's no flicker and no blank page.
